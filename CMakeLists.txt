@@ -1,0 +1,31 @@
+cmake_minimum_required(VERSION  3.15)
+project(designpatterns)
+
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+
+
+add_executable(${PROJECT_NAME}  main.cpp)
+
+
+#no-PIE-will risk the address space layout randomization (ASLR) 
+#tjhe memory locations are relative from the base address of the frame
+set_target_properties(${PROJECT_NAME} PROPERTIES
+POSITION_INDEPENDENT_CODE ON
+)
+
+
+
+if(UNIX AND NOT APPLE)
+
+target_include_directories(${PROJECT_NAME} PRIVATE /usr/include/asio)
+target_link_libraries(${PROJECT_NAME} PRIVATE  pthread  crypto)
+#just in case you wna t a statically  linked binary and no dynamic linker even though 
+#it has no PIE; remeber tis type of linkig fix everythingi nplace and the memory goes up 
+# target_link_options(${PROJECT_NAME} PRIVATE   -static)
+
+endif()
+
+
