@@ -6,8 +6,8 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 
-
-add_executable(${PROJECT_NAME}  main.cpp)
+add_subdirectory(Creational)
+add_executable(${PROJECT_NAME}  src/main.cpp)
 
 
 #no-PIE-will risk the address space layout randomization (ASLR) 
@@ -25,6 +25,8 @@ target_link_libraries(${PROJECT_NAME} PRIVATE  pthread  crypto)
 #just in case you wna t a statically  linked binary and no dynamic linker even though 
 #it has no PIE; remeber tis type of linkig fix everythingi nplace and the memory goes up 
 # target_link_options(${PROJECT_NAME} PRIVATE   -static)
+elseif(APPLE)
+target_link_libraries(${CMAKE_PROJECT_NAME}  PRIVATE creational)
 
 endif()
 
