@@ -1,9 +1,9 @@
 #pragma once
 #include "Button.hpp"
 
-namespace Creational {
+namespace creational {
 
-class WindowsButton : public Button {
+class WindowsButton : public creational::Button {
 public:
     void render() const override;
     void onClick() const override;

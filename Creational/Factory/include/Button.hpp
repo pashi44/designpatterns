@@ -1,6 +1,6 @@
 #pragma once
 
-namespace Creational { 
+namespace creational { 
 
 class Button {
 public:

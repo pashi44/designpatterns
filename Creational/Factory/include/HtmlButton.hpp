@@ -1,14 +1,14 @@
-#pragma once
-#include <iostream>
+#pragma  once 
+#include<iostream>
+#include  "Button.hpp"
 
-namespace creational{
+namespace creational
+{
+struct  HtmlButton :public Button{
 
+void  render() const  override;
+void onClick()  const  override;
 
- class HtmlButton {
-
-
- };
-
-
+};
 
 }
