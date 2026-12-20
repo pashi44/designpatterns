@@ -2,14 +2,17 @@
 
 #include  "Button.hpp"
 #include "ButtonFactory.hpp"
+#include "HtmlButton.hpp"
 
 namespace creational
 {
-struct  HtmlButtonFactory :public ButtonFactory{
+class  HtmlButtonFactory :public ButtonFactory{
 public:
 
-private:
 
+creational::Button &createButton() override;
+private:
+HtmlButton _htmlbutton;
 
 
 

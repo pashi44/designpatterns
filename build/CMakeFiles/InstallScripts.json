@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/Users/nuthulprashanth/designpatterns/build/cmake_install.cmake",
-		"/Users/nuthulprashanth/designpatterns/build/Creational/cmake_install.cmake",
-		"/Users/nuthulprashanth/designpatterns/build/Creational/Factory/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

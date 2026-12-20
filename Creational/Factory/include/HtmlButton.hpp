@@ -6,8 +6,8 @@ namespace creational
 {
 struct  HtmlButton :public Button{
 
-void  render() const  override;
-void onClick()  const  override;
+void  render()   override;
+void onClick()  override;
 
 };
 

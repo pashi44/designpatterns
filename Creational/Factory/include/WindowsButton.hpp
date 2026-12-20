@@ -5,8 +5,8 @@ namespace creational {
 
 class WindowsButton : public creational::Button {
 public:
-    void render() const override;
-    void onClick() const override;
+    void render()  override;
+    void onClick()  override;
 };
 
 }

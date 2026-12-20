@@ -4,8 +4,8 @@ namespace creational {
 
 class Button {
 public:
-    virtual void render() const = 0;
-    virtual void onClick() const = 0;
+    virtual void render()  = 0;
+    virtual void onClick()  = 0;
     virtual ~Button() = default;
 
 
