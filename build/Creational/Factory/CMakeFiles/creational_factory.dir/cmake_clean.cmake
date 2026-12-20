@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/creational_factory.dir/src/HtmlButton.cpp.o"
   "CMakeFiles/creational_factory.dir/src/HtmlButton.cpp.o.d"
+  "CMakeFiles/creational_factory.dir/src/HtmlButtonFactory.cpp.o"
+  "CMakeFiles/creational_factory.dir/src/HtmlButtonFactory.cpp.o.d"
   "CMakeFiles/creational_factory.dir/src/WindowsButton.cpp.o"
   "CMakeFiles/creational_factory.dir/src/WindowsButton.cpp.o.d"
   "CMakeFiles/creational_factory.dir/src/WindowsButtonFactory.cpp.o"

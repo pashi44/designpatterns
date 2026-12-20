@@ -154,6 +154,30 @@ src/HtmlButton.cpp.s:
 	cd /Users/nuthulprashanth/designpatterns/build && $(MAKE) $(MAKESILENT) -f Creational/Factory/CMakeFiles/creational_factory.dir/build.make Creational/Factory/CMakeFiles/creational_factory.dir/src/HtmlButton.cpp.s
 .PHONY : src/HtmlButton.cpp.s
 
+src/HtmlButtonFactory.o: src/HtmlButtonFactory.cpp.o
+.PHONY : src/HtmlButtonFactory.o
+
+# target to build an object file
+src/HtmlButtonFactory.cpp.o:
+	cd /Users/nuthulprashanth/designpatterns/build && $(MAKE) $(MAKESILENT) -f Creational/Factory/CMakeFiles/creational_factory.dir/build.make Creational/Factory/CMakeFiles/creational_factory.dir/src/HtmlButtonFactory.cpp.o
+.PHONY : src/HtmlButtonFactory.cpp.o
+
+src/HtmlButtonFactory.i: src/HtmlButtonFactory.cpp.i
+.PHONY : src/HtmlButtonFactory.i
+
+# target to preprocess a source file
+src/HtmlButtonFactory.cpp.i:
+	cd /Users/nuthulprashanth/designpatterns/build && $(MAKE) $(MAKESILENT) -f Creational/Factory/CMakeFiles/creational_factory.dir/build.make Creational/Factory/CMakeFiles/creational_factory.dir/src/HtmlButtonFactory.cpp.i
+.PHONY : src/HtmlButtonFactory.cpp.i
+
+src/HtmlButtonFactory.s: src/HtmlButtonFactory.cpp.s
+.PHONY : src/HtmlButtonFactory.s
+
+# target to generate assembly for a file
+src/HtmlButtonFactory.cpp.s:
+	cd /Users/nuthulprashanth/designpatterns/build && $(MAKE) $(MAKESILENT) -f Creational/Factory/CMakeFiles/creational_factory.dir/build.make Creational/Factory/CMakeFiles/creational_factory.dir/src/HtmlButtonFactory.cpp.s
+.PHONY : src/HtmlButtonFactory.cpp.s
+
 src/WindowsButton.o: src/WindowsButton.cpp.o
 .PHONY : src/WindowsButton.o
 
@@ -214,6 +238,9 @@ help:
 	@echo "... src/HtmlButton.o"
 	@echo "... src/HtmlButton.i"
 	@echo "... src/HtmlButton.s"
+	@echo "... src/HtmlButtonFactory.o"
+	@echo "... src/HtmlButtonFactory.i"
+	@echo "... src/HtmlButtonFactory.s"
 	@echo "... src/WindowsButton.o"
 	@echo "... src/WindowsButton.i"
 	@echo "... src/WindowsButton.s"
