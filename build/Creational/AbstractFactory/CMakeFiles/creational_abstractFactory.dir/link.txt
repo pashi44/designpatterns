@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcreational_abstractFactory.a CMakeFiles/creational_abstractFactory.dir/src/WindowsCheckbox.cpp.o CMakeFiles/creational_abstractFactory.dir/src/HtmlCheckbox.cpp.o CMakeFiles/creational_abstractFactory.dir/src/WindowsUIFactory.cpp.o CMakeFiles/creational_abstractFactory.dir/src/HtmlUIFactory.cpp.o
+/usr/bin/ranlib libcreational_abstractFactory.a

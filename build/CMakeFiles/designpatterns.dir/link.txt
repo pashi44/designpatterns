@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/designpatterns.dir/src/main.cpp.o -o designpatterns  Creational/AbstractFactory/libcreational_abstractFactory.a Creational/Factory/libcreational_factory.a
