@@ -1,4 +1,5 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/designpatterns.dir/link.d"
   "CMakeFiles/designpatterns.dir/src/main.cpp.o"
   "CMakeFiles/designpatterns.dir/src/main.cpp.o.d"
   "designpatterns"
